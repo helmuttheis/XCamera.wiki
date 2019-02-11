@@ -12,5 +12,5 @@ Neue Tags können einfach eigegeben und mit Enter bestätigt werden.
 ### Suchen
 Suchbegriffe können in den Dropdowns ausgewählt werden. Soll kein Suchbegriff für eine Kategorie ausgewählt werden, kann der Text wieder gelöscht werden. Die gefundenen Bilder werden in der Liste darunter angezeigt. Ist ein Bild ausgewählt wird es rechts angezeigt und darüber stehen die zugehörigen Tags.
 
-##Verbindung starten
+## Verbindung starten
 Eine Verbindung kann bei "Tools > Verbindung" gestartet werden. In dem sich öffnenden Fenster muss die IP-Addresse ausgewählt werden, die im Lokalen Netzwerk gültig ist. Dann kann der Server gestartet werden, solange der Server läuft können Daten von anderen Geräten übertragen werden. Ist die Übertragung abgeschlosse, kann der Server mit "Stop" wieder beendet werden und das Fenster schließt sich automatisch.
