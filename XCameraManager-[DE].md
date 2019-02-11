@@ -1,0 +1,9 @@
+## Installation
+Entpacken der XCameraManager.zip Datei an einen beliebigen Ort. Starten des Programm mit der XCameraManager.exe Datei.
+Beim ersten Starten der Anwendung muss bei der Auswahl "Verzeichnis" der gewünschte Speicherort für die Bilder und die zugehörigen Datenbanken ausgewählt werden.
+
+## Neues Projekt erstellen 
+Ein neues Projekt kann unter dem Menüpunkt "Projekt > Neu" erstellt werden. Nach Bestätigung der Namenseingabe kommt eine Meldung ob Demodaten erzeugt werden sollen, dies ist noch übrig geblieben von unseren Tests. "Nein" erzeugt in diesem Fall ein leeres Projekt.
+
+## Projekt öffnen und bearbeiten
+Im Dropdown-Menü "Projekte" werden alle Projekte im festgelegten Ordner angezeigt. Die drei Punkte daneben öffnen den Datei-Explorer mit dem Ordner des Projekts.
