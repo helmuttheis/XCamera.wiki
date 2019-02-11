@@ -1,4 +1,4 @@
-<div>
+<div style="color: red ">
 > **Hinweis:** Aktuell muss der XCameraManager, um erfolgreich die Server-Funktion nutzen zu können als Administrator gestartet werden!
 </div>
 
