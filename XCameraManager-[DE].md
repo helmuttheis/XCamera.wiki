@@ -7,3 +7,7 @@ Ein neues Projekt kann unter dem Menüpunkt "Projekt > Neu" erstellt werden. Nac
 
 ## Projekt öffnen und bearbeiten
 Im Dropdown-Menü "Projekte" werden alle Projekte im festgelegten Ordner angezeigt. Die drei Punkte daneben öffnen den Datei-Explorer mit dem Ordner des Projekts.
+### Neue Tags hinzufügen
+Neue Tags können einfach eigegeben und mit Enter bestätigt werden.
+### Suchen
+Suchbegriffe können in den Dropdowns ausgewählt werden. Soll kein Suchbegriff für eine Kategorie ausgewählt werden, kann der Text wieder gelöscht werden. Die gefundenen Bilder werden in der Liste darunter angezeigt. Ist ein Bild ausgewählt wird es rechts angezeigt und darüber stehen die zugehörigen Tags.
