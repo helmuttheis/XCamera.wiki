@@ -1,3 +1,5 @@
+> **Hinweis:** Aktuell muss der XCameraManager, um erfolgreich die Server-Funktion nutzen zu können als Administrator gestartet werden!
+
 ## Installation
 Entpacken der XCameraManager.zip Datei an einen beliebigen Ort. Starten des Programm mit der XCameraManager.exe Datei.
 Beim ersten Starten der Anwendung muss bei der Auswahl "Verzeichnis" der gewünschte Speicherort für die Bilder und die zugehörigen Datenbanken ausgewählt werden.
