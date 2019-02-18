@@ -5,7 +5,7 @@ Entpacken der XCameraManager.zip Datei an einen beliebigen Ort. Starten des Prog
 Beim ersten Starten der Anwendung muss bei der Auswahl "Verzeichnis" der gewünschte Speicherort für die Bilder (außerhalb des Installationsordners ist empfohlen) und die zugehörigen Datenbanken ausgewählt werden.
 
 ## Update
-Zum updaten des Programm genauso vorgehen, wie bei der Installation und die vorhandenen Daten überschreiben. Alle Einstellungen sollten erhalten bleiben.
+Zum updaten des Programm genauso vorgehen wie bei der Installation und die vorhandenen Daten überschreiben. Alle Einstellungen sollten erhalten bleiben.
 ### Datenbankupdate
 Sollte ein Datenbankupdate nötig sein, kann dies über "Tools > Patch Datenbank" durchgeführt werden. Infos ob ein Datenbankupdate nötig ist, können in der [[Versionshistorie|https://github.com/helmuttheis/XCamera/wiki/Was-ist-neu-%5BDE%5D#datenbankupdate]] gefunden werden. 
 
