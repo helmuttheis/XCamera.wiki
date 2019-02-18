@@ -1,7 +1,7 @@
 ## Versionshistorie XCameraManager
 
 ### Version 1.0.1
-> **Hinweis:** Update der Datenbank nötig, wenn schon Bilder aufgenommen wurden, siehe [[XCameraManager [DE]|https://github.com/helmuttheis/XCamera/wiki/XCameraManager-%5BDE%5D#datenbankpdate]]
+> **Hinweis:** Update der Datenbank nötig, wenn schon Bilder aufgenommen wurden, siehe [[XCameraManager [DE]|https://github.com/helmuttheis/XCamera/wiki/XCameraManager-%5BDE%5D#datenbankupdate]]
 1. Datumsauswahl hinzugefügt
 2. Möglichkeit zum Anzeigen von Bildern in der Liste (noch nicht empfohlen, siehe [[XCameraManager [DE]|https://github.com/helmuttheis/XCamera/wiki/XCameraManager-%5BDE%5D#experimentell-bilder-in-liste-anzeigen]])
 3. Neuaufbau der UI
