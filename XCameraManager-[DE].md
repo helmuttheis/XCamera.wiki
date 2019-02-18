@@ -1,8 +1,11 @@
-> **Hinweis:** Aktuell muss der XCameraManager, um erfolgreich die Server-Funktion nutzen zu können als Administrator gestartet werden!
+> **Hinweis:** Aktuell muss der XCameraManager, um erfolgreich die Server-Funktion nutzen zu können, als Administrator gestartet werden!
 
 ## Installation
 Entpacken der XCameraManager.zip Datei an einen beliebigen Ort. Starten des Programm mit der XCameraManager.exe Datei.
-Beim ersten Starten der Anwendung muss bei der Auswahl "Verzeichnis" der gewünschte Speicherort für die Bilder und die zugehörigen Datenbanken ausgewählt werden.
+Beim ersten Starten der Anwendung muss bei der Auswahl "Verzeichnis" der gewünschte Speicherort für die Bilder (auérhalb des Installationsordners ist empfohlen) und die zugehörigen Datenbanken ausgewählt werden.
+
+##Update
+Zum updaten des Programm genauso vorgehen, wie bei der Installation und die vorhandenen Daten überschreiben. Alle Einstellungen sollten erhalten bleiben.
 
 ## Neues Projekt erstellen 
 Ein neues Projekt kann unter dem Menüpunkt "Projekt > Neu" erstellt werden. Nach Bestätigung der Namenseingabe kommt eine Meldung ob Demodaten erzeugt werden sollen, dies ist noch übrig geblieben von unseren Tests. "Nein" erzeugt in diesem Fall ein leeres Projekt.
@@ -13,6 +16,9 @@ Im Dropdown-Menü "Projekte" werden alle Projekte im festgelegten Ordner angezei
 Neue Tags können einfach eigegeben und mit Enter bestätigt werden.
 ### Suchen
 Suchbegriffe können in den Dropdowns ausgewählt werden. Soll kein Suchbegriff für eine Kategorie ausgewählt werden, kann der Text wieder gelöscht werden. Die gefundenen Bilder werden in der Liste darunter angezeigt. Ist ein Bild ausgewählt wird es rechts angezeigt und darüber stehen die zugehörigen Tags.
+
+## (experimentell) Bilder in Liste anzeigen
+Am unteren rechten Rand des Fenster ist eine Auswahl "Bilder in Liste anzeigen", diese Zeit die Bilder nach der Suche klein in der Liste mit an. Aktuell nur für wenige Bilder geeignet, da das gesamte Bild geladen wird und daher viel Arbeitsspeicher verbraucht wird.
 
 ## Verbindung starten
 Eine Verbindung kann bei "Tools > Verbindung" gestartet werden. In dem sich öffnenden Fenster muss die IP-Addresse ausgewählt werden, die im Lokalen Netzwerk gültig ist. Dann kann der Server gestartet werden, solange der Server läuft können Daten von anderen Geräten übertragen werden. Ist die Übertragung abgeschlosse, kann der Server mit "Stop" wieder beendet werden und das Fenster schließt sich automatisch.
