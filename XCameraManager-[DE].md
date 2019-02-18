@@ -2,7 +2,7 @@
 
 ## Installation
 Entpacken der XCameraManager.zip Datei an einen beliebigen Ort. Starten des Programm mit der XCameraManager.exe Datei.
-Beim ersten Starten der Anwendung muss bei der Auswahl "Verzeichnis" der gewünschte Speicherort für die Bilder (auérhalb des Installationsordners ist empfohlen) und die zugehörigen Datenbanken ausgewählt werden.
+Beim ersten Starten der Anwendung muss bei der Auswahl "Verzeichnis" der gewünschte Speicherort für die Bilder (außerhalb des Installationsordners ist empfohlen) und die zugehörigen Datenbanken ausgewählt werden.
 
 ## Update
 Zum updaten des Programm genauso vorgehen, wie bei der Installation und die vorhandenen Daten überschreiben. Alle Einstellungen sollten erhalten bleiben.
