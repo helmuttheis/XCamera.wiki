@@ -1,0 +1,17 @@
+## Versionshistorie XCameraManager
+
+### Version 1.0.1
+> **Hinweis:** Update der Datenbank nötig, wenn schon Bilder aufgenommen wurden, siehe [[XCameraManager [DE]|https://github.com/helmuttheis/XCamera/wiki/XCameraManager-%5BDE%5D#Update]]
+1. Datumsauswahl hinzugefügt
+2. Möglichkeit zum Anzeigen von Bildern in der Liste (noch nicht empfohlen, siehe [[XCameraManager [DE]|https://github.com/helmuttheis/XCamera/wiki/XCameraManager-%5BDE%5D]])
+3. Neuaufbau der UI
+
+## Versionshistorie XCamera Android
+
+### Version 1.0.1
+1. Datenbankeintrag für Aufnahmedatum hinzugefügt
+
+## Versionshistorie XCamera UWP
+
+### Version 1.0.1
+1. Datenbankeintrag für Aufnahmedatum hinzugefügt
