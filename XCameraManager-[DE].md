@@ -4,8 +4,10 @@
 Entpacken der XCameraManager.zip Datei an einen beliebigen Ort. Starten des Programm mit der XCameraManager.exe Datei.
 Beim ersten Starten der Anwendung muss bei der Auswahl "Verzeichnis" der gewünschte Speicherort für die Bilder (auérhalb des Installationsordners ist empfohlen) und die zugehörigen Datenbanken ausgewählt werden.
 
-##Update
+## Update
 Zum updaten des Programm genauso vorgehen, wie bei der Installation und die vorhandenen Daten überschreiben. Alle Einstellungen sollten erhalten bleiben.
+### Datenbankupdate
+Sollte ein Datenbankupdate nötig sein, kann dies über "Tools > Patch Datenbank" durchgeführt werden. Infos ob ein Datenbankupdate nötig ist, können in der [[Versionshistorie|https://github.com/helmuttheis/XCamera/wiki/Was-ist-neu-%5BDE%5D#datenbankupdate]] gefunden werden. 
 
 ## Neues Projekt erstellen 
 Ein neues Projekt kann unter dem Menüpunkt "Projekt > Neu" erstellt werden. Nach Bestätigung der Namenseingabe kommt eine Meldung ob Demodaten erzeugt werden sollen, dies ist noch übrig geblieben von unseren Tests. "Nein" erzeugt in diesem Fall ein leeres Projekt.
