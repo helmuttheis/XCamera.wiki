@@ -17,3 +17,4 @@
 1. Datenbankeintrag für Aufnahmedatum hinzugefügt
 
 ## Datenbankupdate
+* Datenbankupdate von Version 1.0.0 auf höhere Version nötig.
