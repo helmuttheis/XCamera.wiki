@@ -1,5 +1,7 @@
 ## Installation
-Zuerst muss in Windows das sogenannte Sideloading aktiviert werden, dadurch können UWP-Apps installiert werden, die nicht über den Windows-Store heruntergeladen wurden. Dazu einfach in die Windows-Suche "Entwicklerfunktionen verwenden" eingeben und in dem sich öffnenden Fenster die Option "Apps querladen" auswählen. Danach kann die Installationsdatei ".appxbundle" ausgeführt werden.
+Zuerst muss in Windows das sogenannte Sideloading aktiviert werden, dadurch können UWP-Apps installiert werden, die nicht über den Windows-Store heruntergeladen wurden. Dazu einfach in die Windows-Suche "Entwicklerfunktionen verwenden" eingeben und in dem sich öffnenden Fenster die Option "Apps querladen" auswählen. 
+Außerdem muss ein Zertifikat installiert werden, dieses liegt der Installtionsdatei bei. Durch Doppelklick kann das Zertifikat ausgeführt werden. Dann kann die Installation über "Zertifikat installieren" gestartet werden. Im ersten Fenster am Besten "Lokaler Computer" auswählen, andere konnte ich nicht testen. Im folgenden Fenster bei "Alle Zertifikate in folgendem Speicher speichern" "Vertrauenswürdige Stammzertifizierungsstellen" auswählen und die Installation abschließen. 
+Danach kann die Installationsdatei ".appxbundle" ausgeführt werden.
 
 ## Update
 Zum Updaten der Anwendung vorgehen wie bei der Installation, beim ausführen der ".appxbundle"-Datei sollte in dem Fenster auch "Aktualiesieren" stehen. Bereits vorhandene Daten bleiben erhalten.
