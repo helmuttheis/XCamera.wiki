@@ -1,5 +1,8 @@
 ## Versionshistorie XCameraManager
 
+### Version 1.0.4
+1. Menüpunkt für die Freischaltung zur Übertragung lokal auf einem Windows Rechner
+
 ### Version 1.0.1
 > **Hinweis:** Update der Datenbank nötig, wenn schon Bilder aufgenommen wurden, siehe [[XCameraManager [DE]|https://github.com/helmuttheis/XCamera/wiki/XCameraManager-%5BDE%5D#datenbankupdate]]
 1. Datumsauswahl hinzugefügt
