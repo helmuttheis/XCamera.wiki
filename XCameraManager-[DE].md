@@ -11,6 +11,7 @@ Sollte ein Datenbankupdate nötig sein, kann dies über "Extras > Patch Datenban
 
 ## Einrichtung des Speicherortes
 Standardmäßig werden die Fotos und die Datenbank in einem Ordner mit dem Projektnamen in dem im Manager gewählten Verzeichnis abgelegt. Es gibt die Möglichkeit die Fotos und die Datenbank auch tiefer in der Ordnerstruktur abzulegen. Zum Beispiel anstelle von "...\<Projektname>\" in "...\<Projektname>\Fotos\XCamera\". Dafür muss in der Datei "XCameraManager.xml", die im Installationsverzeichnis des Managers liegt, bei der Einstellung "pathDbSuffix", bzw. "pathPicSuffix", zwischen den spitzen Klammern `Fotos\XCamera` hinzugefügt werden. Dabei darauf achten und dass davor und danach keine Backslash sind, ansonsten kann der Ordner frei verändert werden.
+
 Wenn schon Fotos und Datenbanken vorhaden sind, kann mit "Extras > Daten verschieben" die Ordnerstruktur angepasst werden. In dem sich öffnenden Fenster einfach die alten und neuen Suffixe eingeben. Mit "OK" kopiert das Programm alle Datenbanken und zugehörigen Bilder an die neuen Orte.
 
 ## Neues Projekt erstellen 
