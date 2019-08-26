@@ -1,4 +1,3 @@
-> **Hinweis:** Aktuell muss der XCameraManager, um erfolgreich die Server-Funktion nutzen zu können, als Administrator gestartet werden! Ab Version 1.0.4 nicht mehr nötig.
 
 ## Installation
 Entpacken der XCameraManager.zip Datei an einen beliebigen Ort. Starten des Programm mit der XCameraManager.exe Datei.
