@@ -31,3 +31,6 @@ Am unteren rechten Rand des Fenster ist eine Auswahl "Bilder in Liste anzeigen",
 Eine Verbindung kann bei "Extras > Verbindung" gestartet werden. In dem sich öffnenden Fenster muss die IP-Addresse ausgewählt werden, die im Lokalen Netzwerk gültig ist. Dann kann der Server gestartet werden, solange der Server läuft können Daten von anderen Geräten übertragen werden. Ist die Übertragung abgeschlosse, kann der Server mit "Stop" wieder beendet werden und das Fenster schließt sich automatisch.
 ### Übertragen lokal
 Zur Nutzung der XCamera-App und des Manager einem Windows 10 Rechner muss der Zugriff für die App lokal erlaubt werden. Dies erfolgt über den Menüpunkt "Extras > XCamera lokal Freischalten". Dieser Schritt muss auf jeden Rechner nur einmal durchgeführt werden.
+
+## Aktuelle Suche in Word exportieren
+Über den Menüpunkt "Projekt > Als Word Dokument" können die aktuell gesuchten Bilder in ein Word-Dokument exportiert werden. Dabei werden die Daten nach einem Template eingefügt, weitere Infomationen finden Sie hier: .
