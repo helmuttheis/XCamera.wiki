@@ -33,4 +33,4 @@ Eine Verbindung kann bei "Extras > Verbindung" gestartet werden. In dem sich öf
 Zur Nutzung der XCamera-App und des Manager einem Windows 10 Rechner muss der Zugriff für die App lokal erlaubt werden. Dies erfolgt über den Menüpunkt "Extras > XCamera lokal Freischalten". Dieser Schritt muss auf jeden Rechner nur einmal durchgeführt werden.
 
 ## Aktuelle Suche in Word exportieren
-Über den Menüpunkt "Projekt > Als Word Dokument" können die aktuell gesuchten Bilder in ein Word-Dokument exportiert werden. Dabei werden die Daten nach einem Template eingefügt, weitere Infomationen finden Sie hier: .
+Über den Menüpunkt "Projekt > Als Word Dokument" können die aktuell gesuchten Bilder in ein Word-Dokument exportiert werden. Dabei werden die Daten nach einem Template eingefügt, weitere Infomationen finden Sie hier: https://github.com/helmuttheis/XCamera/wiki/Export-in-Word-%5BDE%5D#export-in-word.
